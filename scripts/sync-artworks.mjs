@@ -279,7 +279,15 @@ const correctedImages = new Set();
 for (const correction of sourceOverrides) {
   const { id } = correction;
   if (!ships.some((ship) => ship.id === correction.shipId)) continue;
-  let artwork = artworks.find((artwork) => artwork.id === id) || artworks.find((artwork) => artwork.kind === 'standard' && artwork.shipId === correction.shipId && artwork.damage === correction.damage && artwork.variantId === correction.variantId);
+  let artwork = artworks.find((artwork) => artwork.id === id);
+  // Update announcements can list seasonal art before the ship gallery does.
+  // Matching by form and damage alone would replace the standard illustration.
+  if (!artwork && correction.kind === 'seasonal') {
+    artworks.push(correction);
+    correctedImages.add(correction.image);
+    continue;
+  }
+  artwork ??= artworks.find((artwork) => artwork.kind === 'standard' && artwork.shipId === correction.shipId && artwork.damage === correction.damage && artwork.variantId === correction.variantId);
   if (!artwork) {
     // Keep a separate stable record for each corrected saved selection, even
     // when the wiki gallery later combines several forms under one image.

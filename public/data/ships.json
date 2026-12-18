@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-24T13:06:18.616Z",
+  "updatedAt": "2026-12-18T17:29:23.948Z",
   "sources": [
     {
       "name": "舰娘百科 · kcdata ship catalog",
@@ -34,7 +34,7 @@
   ],
   "stats": {
     "ships": 332,
-    "forms": 870,
+    "forms": 875,
     "shipTypes": 19
   },
   "grouping": "Playable ships only. Remodel-connected forms belong to one ship. Type-changing remodels are available under each form’s ship type. Fast and slow battleships share BB.",
@@ -3791,6 +3791,17 @@
           "typeId": "DD",
           "image": "/ships/246.png",
           "wikiId": "083a"
+        },
+        {
+          "id": "757",
+          "names": {
+            "zh": "五月雨改补",
+            "ja": "五月雨改補",
+            "en": "Samidare Kai Ho"
+          },
+          "typeId": "DD",
+          "image": "/ships/246.png",
+          "wikiId": "083b"
         }
       ],
       "classId": "23",
@@ -4968,6 +4979,17 @@
           "typeId": "SSV",
           "image": "/ships/399.png",
           "wikiId": "127a"
+        },
+        {
+          "id": "754",
+          "names": {
+            "zh": "伊58改哨",
+            "ja": "伊58改哨",
+            "en": "I-58 Kai Shou"
+          },
+          "typeId": "SSV",
+          "image": "/ships/399.png",
+          "wikiId": "127b"
         }
       ],
       "classId": "36",
@@ -6288,6 +6310,17 @@
           "typeId": "DD",
           "image": "/ships/322.png",
           "wikiId": "186a"
+        },
+        {
+          "id": "980",
+          "names": {
+            "zh": "时津风改二",
+            "ja": "時津風改二",
+            "en": "Tokitsukaze Kai Ni"
+          },
+          "typeId": "DD",
+          "image": "/ships/980.png",
+          "wikiId": "580"
         }
       ],
       "classId": "30",
@@ -7454,6 +7487,17 @@
           "typeId": "DD",
           "image": "/ships/354.png",
           "wikiId": "254a"
+        },
+        {
+          "id": "755",
+          "names": {
+            "zh": "岚改袭",
+            "ja": "嵐改襲",
+            "en": "Arashi Kai Shuu"
+          },
+          "typeId": "DD",
+          "image": "/ships/354.png",
+          "wikiId": "254b"
         }
       ],
       "classId": "30",
@@ -7487,6 +7531,17 @@
           "typeId": "DD",
           "image": "/ships/355.png",
           "wikiId": "255a"
+        },
+        {
+          "id": "756",
+          "names": {
+            "zh": "萩风改侦",
+            "ja": "萩風改偵",
+            "en": "Hagikaze Kai Tei"
+          },
+          "typeId": "DD",
+          "image": "/ships/355.png",
+          "wikiId": "255b"
         }
       ],
       "classId": "30",

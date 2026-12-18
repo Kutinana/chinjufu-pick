@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-25T09:47:09.695Z",
+  "updatedAt": "2026-12-18T17:29:23.948Z",
   "sources": [
     {
       "name": "舰娘百科 · 公开舰娘条目立绘画廊",
@@ -14,16 +14,16 @@
     "syncing": false,
     "ships": 332,
     "shipsWithArt": 332,
-    "artworks": 3587,
-    "standard": 1428,
-    "seasonal": 2159,
-    "normal": 1799,
-    "damaged": 1788,
+    "artworks": 3623,
+    "standard": 1430,
+    "seasonal": 2193,
+    "normal": 1817,
+    "damaged": 1806,
     "pageFailures": [],
     "imageFailures": [],
-    "forms": 870,
-    "formsWithStandardNormal": 870,
-    "formsWithStandardDamaged": 870
+    "forms": 875,
+    "formsWithStandardNormal": 875,
+    "formsWithStandardDamaged": 875
   },
   "artworks": [
     {
@@ -3789,6 +3789,50 @@
       "source": "https://zh.kcwiki.cn/wiki/%E9%98%B3%E7%82%8E",
       "sourceImage": "https://uploads.kcwiki.cn/commons/0/05/KanMusu366Illust.png",
       "sourceCaption": "阳炎改二 全身图"
+    },
+    {
+      "id": "art-17-49be8fecd620",
+      "shipId": "17",
+      "variantId": "17",
+      "variantIds": [
+        "17",
+        "225",
+        "566"
+      ],
+      "names": {
+        "zh": "阳炎/阳炎改/阳炎改二 2026年圣诞节限定立绘",
+        "ja": "陽炎 · 2026年 クリスマス",
+        "en": "Kagerou · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "normal",
+      "image": "/artworks/49be8fecd620.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu091HDIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/8/8d/KanMusu091HDIllustChristmas2026.png",
+      "sourceCaption": "阳炎/改/改二",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-17-0523998b1a8f",
+      "shipId": "17",
+      "variantId": "17",
+      "variantIds": [
+        "17",
+        "225",
+        "566"
+      ],
+      "names": {
+        "zh": "阳炎/阳炎改/阳炎改二 2026年圣诞节限定中破立绘",
+        "ja": "陽炎 · 2026年 クリスマス",
+        "en": "Kagerou · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "damaged",
+      "image": "/artworks/0523998b1a8f.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu091HDDmgIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/3/38/KanMusu091HDDmgIllustChristmas2026.png",
+      "sourceCaption": "阳炎/改/改二 中破",
+      "sourceLocked": true
     },
     {
       "id": "art-18-32190c21a3ba",
@@ -8588,7 +8632,8 @@
       "variantId": "46",
       "variantIds": [
         "46",
-        "246"
+        "246",
+        "757"
       ],
       "names": {
         "zh": "五月雨 · 原版立绘",
@@ -8600,7 +8645,9 @@
       "image": "/artworks/d133816b9754.webp",
       "source": "https://zh.kcwiki.cn/wiki/%E4%BA%94%E6%9C%88%E9%9B%A8",
       "sourceImage": "https://uploads.kcwiki.cn/commons/f/f0/KanMusu083DmgIllust.png",
-      "sourceCaption": "五月雨/五月雨改 中破全身图"
+      "sourceCaption": "五月雨/五月雨改 中破全身图",
+      "sharedVariantSource": "https://zh.kcwiki.cn/wiki/%E6%B8%B8%E6%88%8F%E6%9B%B4%E6%96%B0/2026%E5%B9%B412%E6%9C%8818%E6%97%A5#%E4%BA%94%E6%9C%88%E9%9B%A8%E6%94%B9%E8%A1%A5",
+      "sourceLocked": true
     },
     {
       "id": "art-46-6308a948cb16",
@@ -8608,7 +8655,8 @@
       "variantId": "46",
       "variantIds": [
         "46",
-        "246"
+        "246",
+        "757"
       ],
       "names": {
         "zh": "五月雨 · 原版立绘",
@@ -8620,7 +8668,9 @@
       "image": "/artworks/6308a948cb16.webp",
       "source": "https://zh.kcwiki.cn/wiki/%E4%BA%94%E6%9C%88%E9%9B%A8",
       "sourceImage": "https://uploads.kcwiki.cn/commons/6/6b/KanMusu083Illust.png",
-      "sourceCaption": "五月雨/五月雨改 全身图"
+      "sourceCaption": "五月雨/五月雨改 全身图",
+      "sharedVariantSource": "https://zh.kcwiki.cn/wiki/%E6%B8%B8%E6%88%8F%E6%9B%B4%E6%96%B0/2026%E5%B9%B412%E6%9C%8818%E6%97%A5#%E4%BA%94%E6%9C%88%E9%9B%A8%E6%94%B9%E8%A1%A5",
+      "sourceLocked": true
     },
     {
       "id": "art-47-3f23b48ce4d2",
@@ -20610,7 +20660,8 @@
       "variantId": "127",
       "variantIds": [
         "127",
-        "399"
+        "399",
+        "754"
       ],
       "names": {
         "zh": "伊58 · 原版立绘",
@@ -20622,7 +20673,9 @@
       "image": "/artworks/dd7c875492a3.webp",
       "source": "https://zh.kcwiki.cn/wiki/%E4%BC%8A58",
       "sourceImage": "https://uploads.kcwiki.cn/commons/f/f7/KanMusu127DmgIllust.png",
-      "sourceCaption": "伊58/伊58改 中破全身图"
+      "sourceCaption": "伊58/伊58改 中破全身图",
+      "sharedVariantSource": "https://zh.kcwiki.cn/wiki/%E6%B8%B8%E6%88%8F%E6%9B%B4%E6%96%B0/2026%E5%B9%B412%E6%9C%8818%E6%97%A5#%E4%BC%8A58%E6%94%B9%E5%93%A8",
+      "sourceLocked": true
     },
     {
       "id": "art-127-5ce523ab8667",
@@ -20630,7 +20683,8 @@
       "variantId": "127",
       "variantIds": [
         "127",
-        "399"
+        "399",
+        "754"
       ],
       "names": {
         "zh": "伊58 · 原版立绘",
@@ -20642,7 +20696,9 @@
       "image": "/artworks/5ce523ab8667.webp",
       "source": "https://zh.kcwiki.cn/wiki/%E4%BC%8A58",
       "sourceImage": "https://uploads.kcwiki.cn/commons/a/a2/KanMusu127Illust.png",
-      "sourceCaption": "伊58/伊58改 全身图"
+      "sourceCaption": "伊58/伊58改 全身图",
+      "sharedVariantSource": "https://zh.kcwiki.cn/wiki/%E6%B8%B8%E6%88%8F%E6%9B%B4%E6%96%B0/2026%E5%B9%B412%E6%9C%8818%E6%97%A5#%E4%BC%8A58%E6%94%B9%E5%93%A8",
+      "sourceLocked": true
     },
     {
       "id": "art-128-a5805942f54b",
@@ -28614,6 +28670,46 @@
       "sourceCaption": "时津风/时津风改 全身图"
     },
     {
+      "id": "art-186-24f9dd515d56",
+      "shipId": "186",
+      "variantId": "980",
+      "variantIds": [
+        "980"
+      ],
+      "names": {
+        "zh": "时津风改二 · 原版立绘",
+        "ja": "時津風改二 · 通常立ち絵",
+        "en": "Tokitsukaze Kai Ni · Standard artwork"
+      },
+      "kind": "standard",
+      "damage": "normal",
+      "image": "/artworks/24f9dd515d56.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu580HDIllust.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/1/12/KanMusu580HDIllust.png",
+      "sourceCaption": "时津风改二 全身图",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-186-123434456157",
+      "shipId": "186",
+      "variantId": "980",
+      "variantIds": [
+        "980"
+      ],
+      "names": {
+        "zh": "时津风改二 · 原版立绘",
+        "ja": "時津風改二 · 通常立ち絵",
+        "en": "Tokitsukaze Kai Ni · Standard artwork"
+      },
+      "kind": "standard",
+      "damage": "damaged",
+      "image": "/artworks/123434456157.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu580HDDmgIllust.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/a/a8/KanMusu580HDDmgIllust.png",
+      "sourceCaption": "时津风改二 中破全身图",
+      "sourceLocked": true
+    },
+    {
       "id": "art-190-95545d6df918",
       "shipId": "190",
       "variantId": "190",
@@ -35107,7 +35203,8 @@
       "variantId": "454",
       "variantIds": [
         "454",
-        "354"
+        "354",
+        "755"
       ],
       "names": {
         "zh": "岚 · 原版立绘",
@@ -35119,7 +35216,9 @@
       "image": "/artworks/6b879d1db260.webp",
       "source": "https://zh.kcwiki.cn/wiki/%E5%B2%9A",
       "sourceImage": "https://uploads.kcwiki.cn/commons/2/29/KanMusu254DmgIllust.png",
-      "sourceCaption": "岚/岚改 中破全身图"
+      "sourceCaption": "岚/岚改 中破全身图",
+      "sharedVariantSource": "https://zh.kcwiki.cn/wiki/%E6%B8%B8%E6%88%8F%E6%9B%B4%E6%96%B0/2026%E5%B9%B412%E6%9C%8818%E6%97%A5#%E5%B2%9A%E6%94%B9%E8%A2%AD",
+      "sourceLocked": true
     },
     {
       "id": "art-454-9f1bfb4acea9",
@@ -35127,7 +35226,8 @@
       "variantId": "454",
       "variantIds": [
         "454",
-        "354"
+        "354",
+        "755"
       ],
       "names": {
         "zh": "岚 · 原版立绘",
@@ -35139,7 +35239,9 @@
       "image": "/artworks/9f1bfb4acea9.webp",
       "source": "https://zh.kcwiki.cn/wiki/%E5%B2%9A",
       "sourceImage": "https://uploads.kcwiki.cn/commons/f/f1/KanMusu254Illust.png",
-      "sourceCaption": "岚/岚改 全身图"
+      "sourceCaption": "岚/岚改 全身图",
+      "sharedVariantSource": "https://zh.kcwiki.cn/wiki/%E6%B8%B8%E6%88%8F%E6%9B%B4%E6%96%B0/2026%E5%B9%B412%E6%9C%8818%E6%97%A5#%E5%B2%9A%E6%94%B9%E8%A2%AD",
+      "sourceLocked": true
     },
     {
       "id": "art-455-c2a446cddac7",
@@ -35147,7 +35249,8 @@
       "variantId": "455",
       "variantIds": [
         "455",
-        "355"
+        "355",
+        "756"
       ],
       "names": {
         "zh": "萩风 · 原版立绘",
@@ -35159,7 +35262,9 @@
       "image": "/artworks/c2a446cddac7.webp",
       "source": "https://zh.kcwiki.cn/wiki/%E8%90%A9%E9%A3%8E",
       "sourceImage": "https://uploads.kcwiki.cn/commons/d/db/KanMusu255DmgIllust.png",
-      "sourceCaption": "萩风/萩风改 中破全身图"
+      "sourceCaption": "萩风/萩风改 中破全身图",
+      "sharedVariantSource": "https://zh.kcwiki.cn/wiki/%E6%B8%B8%E6%88%8F%E6%9B%B4%E6%96%B0/2026%E5%B9%B412%E6%9C%8818%E6%97%A5#%E8%90%A9%E9%A3%8E%E6%94%B9%E4%BE%A6",
+      "sourceLocked": true
     },
     {
       "id": "art-455-e03cc644cee7",
@@ -35167,7 +35272,8 @@
       "variantId": "455",
       "variantIds": [
         "455",
-        "355"
+        "355",
+        "756"
       ],
       "names": {
         "zh": "萩风 · 原版立绘",
@@ -35179,7 +35285,9 @@
       "image": "/artworks/e03cc644cee7.webp",
       "source": "https://zh.kcwiki.cn/wiki/%E8%90%A9%E9%A3%8E",
       "sourceImage": "https://uploads.kcwiki.cn/commons/f/f8/KanMusu255Illust.png",
-      "sourceCaption": "萩风/萩风改 全身图"
+      "sourceCaption": "萩风/萩风改 全身图",
+      "sharedVariantSource": "https://zh.kcwiki.cn/wiki/%E6%B8%B8%E6%88%8F%E6%9B%B4%E6%96%B0/2026%E5%B9%B412%E6%9C%8818%E6%97%A5#%E8%90%A9%E9%A3%8E%E6%94%B9%E4%BE%A6",
+      "sourceLocked": true
     },
     {
       "id": "art-455-f6304002d76b",
@@ -37732,6 +37840,88 @@
       "sourceLocked": true
     },
     {
+      "id": "art-480-bab36890fafd",
+      "shipId": "480",
+      "variantId": "480",
+      "variantIds": [
+        "480",
+        "391"
+      ],
+      "names": {
+        "zh": "狭雾/狭雾改 2026年圣诞节限定立绘",
+        "ja": "狭霧 · 2026年 クリスマス",
+        "en": "Sagiri · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "normal",
+      "image": "/artworks/bab36890fafd.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu280HDIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/b/b9/KanMusu280HDIllustChristmas2026.png",
+      "sourceCaption": "狭雾/改",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-480-123679ff4b3b",
+      "shipId": "480",
+      "variantId": "480",
+      "variantIds": [
+        "480",
+        "391"
+      ],
+      "names": {
+        "zh": "狭雾/狭雾改 2026年圣诞节限定中破立绘",
+        "ja": "狭霧 · 2026年 クリスマス",
+        "en": "Sagiri · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "damaged",
+      "image": "/artworks/123679ff4b3b.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu280HDDmgIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/6/6a/KanMusu280HDDmgIllustChristmas2026.png",
+      "sourceCaption": "狭雾/改 中破",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-480-efb90ac8e447",
+      "shipId": "480",
+      "variantId": "902",
+      "variantIds": [
+        "902"
+      ],
+      "names": {
+        "zh": "狭雾改二 2026年圣诞节限定立绘",
+        "ja": "狭霧改二 · 2026年 クリスマス",
+        "en": "Sagiri Kai Ni · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "normal",
+      "image": "/artworks/efb90ac8e447.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu502HDIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/1/1b/KanMusu502HDIllustChristmas2026.png",
+      "sourceCaption": "狭雾改二",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-480-fea1d07efa56",
+      "shipId": "480",
+      "variantId": "902",
+      "variantIds": [
+        "902"
+      ],
+      "names": {
+        "zh": "狭雾改二 2026年圣诞节限定中破立绘",
+        "ja": "狭霧改二 · 2026年 クリスマス",
+        "en": "Sagiri Kai Ni · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "damaged",
+      "image": "/artworks/fea1d07efa56.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu502HDDmgIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/c/c0/KanMusu502HDDmgIllustChristmas2026.png",
+      "sourceCaption": "狭雾改二 中破",
+      "sourceLocked": true
+    },
+    {
       "id": "art-481-f824bff0ab32",
       "shipId": "481",
       "variantId": "481",
@@ -38278,6 +38468,46 @@
       "source": "https://zh.kcwiki.cn/wiki/%E6%BB%A8%E6%B3%A2",
       "sourceImage": "https://uploads.kcwiki.cn/commons/8/8e/KanMusu583HDDmgIllustSeika2025.png",
       "sourceCaption": "滨波改二 夏服中破全身图"
+    },
+    {
+      "id": "art-484-859d3f959a7f",
+      "shipId": "484",
+      "variantId": "983",
+      "variantIds": [
+        "983"
+      ],
+      "names": {
+        "zh": "滨波改二 2026年圣诞节限定立绘",
+        "ja": "浜波改二 · 2026年 クリスマス",
+        "en": "Hamanami Kai Ni · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "normal",
+      "image": "/artworks/859d3f959a7f.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu583HDIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/6/6f/KanMusu583HDIllustChristmas2026.png",
+      "sourceCaption": "滨波改二",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-484-181eb6e71d9b",
+      "shipId": "484",
+      "variantId": "983",
+      "variantIds": [
+        "983"
+      ],
+      "names": {
+        "zh": "滨波改二 2026年圣诞节限定中破立绘",
+        "ja": "浜波改二 · 2026年 クリスマス",
+        "en": "Hamanami Kai Ni · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "damaged",
+      "image": "/artworks/181eb6e71d9b.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu583HDDmgIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/a/a8/KanMusu583HDDmgIllustChristmas2026.png",
+      "sourceCaption": "滨波改二 中破",
+      "sourceLocked": true
     },
     {
       "id": "art-485-95d969dc743d",
@@ -45340,6 +45570,48 @@
       "source": "https://zh.kcwiki.cn/wiki/File:KanMusu370aHDIllust.png",
       "sourceImage": "https://uploads.kcwiki.cn/commons/a/a3/KanMusu370aHDIllust.png",
       "sourceCaption": "平户改 正常全身图",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-570-278bf6d94338",
+      "shipId": "570",
+      "variantId": "570",
+      "variantIds": [
+        "570",
+        "684"
+      ],
+      "names": {
+        "zh": "平户/平户改 2026年圣诞节限定立绘",
+        "ja": "平戸 · 2026年 クリスマス",
+        "en": "Hirato · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "normal",
+      "image": "/artworks/278bf6d94338.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu370HDIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/4/47/KanMusu370HDIllustChristmas2026.png",
+      "sourceCaption": "平户/改",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-570-5ddfd4ce0b9f",
+      "shipId": "570",
+      "variantId": "570",
+      "variantIds": [
+        "570",
+        "684"
+      ],
+      "names": {
+        "zh": "平户/平户改 2026年圣诞节限定中破立绘",
+        "ja": "平戸 · 2026年 クリスマス",
+        "en": "Hirato · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "damaged",
+      "image": "/artworks/5ddfd4ce0b9f.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu370HDDmgIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/5/5d/KanMusu370HDDmgIllustChristmas2026.png",
+      "sourceCaption": "平户/改 中破",
       "sourceLocked": true
     },
     {
@@ -61129,6 +61401,46 @@
       "sourceLocked": true
     },
     {
+      "id": "art-933-5d388116cffa",
+      "shipId": "933",
+      "variantId": "938",
+      "variantIds": [
+        "938"
+      ],
+      "names": {
+        "zh": "马萨诸塞改 2026年圣诞节限定立绘",
+        "ja": "Massachusetts改 · 2026年 クリスマス",
+        "en": "Massachusetts Kai · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "normal",
+      "image": "/artworks/5d388116cffa.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu538HDIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/4/44/KanMusu538HDIllustChristmas2026.png",
+      "sourceCaption": "马萨诸塞改",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-933-daf2ea491098",
+      "shipId": "933",
+      "variantId": "938",
+      "variantIds": [
+        "938"
+      ],
+      "names": {
+        "zh": "马萨诸塞改 2026年圣诞节限定中破立绘",
+        "ja": "Massachusetts改 · 2026年 クリスマス",
+        "en": "Massachusetts Kai · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "damaged",
+      "image": "/artworks/daf2ea491098.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu538HDDmgIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/f/f6/KanMusu538HDDmgIllustChristmas2026.png",
+      "sourceCaption": "马萨诸塞改 中破",
+      "sourceLocked": true
+    },
+    {
       "id": "art-934-252c5394e527",
       "shipId": "934",
       "variantId": "731",
@@ -66323,6 +66635,126 @@
       "sourceCaption": "野埼改 十三周年限定中破立绘"
     },
     {
+      "id": "art-988-67b0a0c91af7",
+      "shipId": "988",
+      "variantId": "988",
+      "variantIds": [
+        "988"
+      ],
+      "names": {
+        "zh": "南海 2026年圣诞节限定立绘",
+        "ja": "南海 · 2026年 クリスマス",
+        "en": "Nankai · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "normal",
+      "image": "/artworks/67b0a0c91af7.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu588HDIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/4/49/KanMusu588HDIllustChristmas2026.png",
+      "sourceCaption": "南海",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-988-ddd02b0c86dc",
+      "shipId": "988",
+      "variantId": "988",
+      "variantIds": [
+        "988"
+      ],
+      "names": {
+        "zh": "南海 2026年圣诞节限定中破立绘",
+        "ja": "南海 · 2026年 クリスマス",
+        "en": "Nankai · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "damaged",
+      "image": "/artworks/ddd02b0c86dc.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu588HDDmgIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/3/32/KanMusu588HDDmgIllustChristmas2026.png",
+      "sourceCaption": "南海 中破",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-988-6dc1808c609c",
+      "shipId": "988",
+      "variantId": "996",
+      "variantIds": [
+        "996"
+      ],
+      "names": {
+        "zh": "野埼 2026年圣诞节限定立绘",
+        "ja": "野埼 · 2026年 クリスマス",
+        "en": "Nosaki · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "normal",
+      "image": "/artworks/6dc1808c609c.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu596HDIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/2/2c/KanMusu596HDIllustChristmas2026.png",
+      "sourceCaption": "野埼",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-988-65e182e45b53",
+      "shipId": "988",
+      "variantId": "996",
+      "variantIds": [
+        "996"
+      ],
+      "names": {
+        "zh": "野埼 2026年圣诞节限定中破立绘",
+        "ja": "野埼 · 2026年 クリスマス",
+        "en": "Nosaki · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "damaged",
+      "image": "/artworks/65e182e45b53.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu596HDDmgIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/c/c8/KanMusu596HDDmgIllustChristmas2026.png",
+      "sourceCaption": "野埼 中破",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-988-75d0507250b4",
+      "shipId": "988",
+      "variantId": "1002",
+      "variantIds": [
+        "1002"
+      ],
+      "names": {
+        "zh": "野埼改 2026年圣诞节限定立绘",
+        "ja": "野埼改 · 2026年 クリスマス",
+        "en": "Nosaki Kai · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "normal",
+      "image": "/artworks/75d0507250b4.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu602HDIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/e/e9/KanMusu602HDIllustChristmas2026.png",
+      "sourceCaption": "野埼改",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-988-8a47f713924c",
+      "shipId": "988",
+      "variantId": "1002",
+      "variantIds": [
+        "1002"
+      ],
+      "names": {
+        "zh": "野埼改 2026年圣诞节限定中破立绘",
+        "ja": "野埼改 · 2026年 クリスマス",
+        "en": "Nosaki Kai · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "damaged",
+      "image": "/artworks/8a47f713924c.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu602HDDmgIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/5/51/KanMusu602HDDmgIllustChristmas2026.png",
+      "sourceCaption": "野埼改 中破",
+      "sourceLocked": true
+    },
+    {
       "id": "art-991-b4b7d7d729e1",
       "shipId": "991",
       "variantId": "747",
@@ -67239,6 +67671,48 @@
       "sourceCaption": "挪威 新年限定中破立绘"
     },
     {
+      "id": "art-998-79fce5f14832",
+      "shipId": "998",
+      "variantId": "998",
+      "variantIds": [
+        "998",
+        "738"
+      ],
+      "names": {
+        "zh": "挪威/挪威改 2026年圣诞节限定立绘",
+        "ja": "Norge · 2026年 クリスマス",
+        "en": "Norge · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "normal",
+      "image": "/artworks/79fce5f14832.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu598HDIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/d/d4/KanMusu598HDIllustChristmas2026.png",
+      "sourceCaption": "挪威/改",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-998-16b80f3a186a",
+      "shipId": "998",
+      "variantId": "998",
+      "variantIds": [
+        "998",
+        "738"
+      ],
+      "names": {
+        "zh": "挪威/挪威改 2026年圣诞节限定中破立绘",
+        "ja": "Norge · 2026年 クリスマス",
+        "en": "Norge · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "damaged",
+      "image": "/artworks/16b80f3a186a.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu598HDDmgIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/d/d2/KanMusu598HDDmgIllustChristmas2026.png",
+      "sourceCaption": "挪威/改 中破",
+      "sourceLocked": true
+    },
+    {
       "id": "art-999-bfafbfd54f6e",
       "shipId": "999",
       "variantId": "739",
@@ -67351,6 +67825,48 @@
       "source": "https://zh.kcwiki.cn/wiki/%E5%9F%83%E5%85%B9%E6%B2%83%E5%B0%94",
       "sourceImage": "https://uploads.kcwiki.cn/commons/b/bb/KanMusu599HDDmgIllustShinnen2026.png",
       "sourceCaption": "埃兹沃尔 新年限定中破立绘"
+    },
+    {
+      "id": "art-999-3575a9e0ea84",
+      "shipId": "999",
+      "variantId": "999",
+      "variantIds": [
+        "999",
+        "739"
+      ],
+      "names": {
+        "zh": "埃兹沃尔/埃兹沃尔改 2026年圣诞节限定立绘",
+        "ja": "Eidsvold · 2026年 クリスマス",
+        "en": "Eidsvold · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "normal",
+      "image": "/artworks/3575a9e0ea84.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu599HDIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/f/f7/KanMusu599HDIllustChristmas2026.png",
+      "sourceCaption": "埃兹沃尔/改",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-999-d59a8892136f",
+      "shipId": "999",
+      "variantId": "999",
+      "variantIds": [
+        "999",
+        "739"
+      ],
+      "names": {
+        "zh": "埃兹沃尔/埃兹沃尔改 2026年圣诞节限定中破立绘",
+        "ja": "Eidsvold · 2026年 クリスマス",
+        "en": "Eidsvold · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "damaged",
+      "image": "/artworks/d59a8892136f.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu599HDDmgIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/4/49/KanMusu599HDDmgIllustChristmas2026.png",
+      "sourceCaption": "埃兹沃尔/改 中破",
+      "sourceLocked": true
     },
     {
       "id": "art-1001-2d7627d1b063",
@@ -69129,6 +69645,86 @@
       "sourceLocked": true
     },
     {
+      "id": "art-1053-527e1c14b748",
+      "shipId": "1053",
+      "variantId": "1053",
+      "variantIds": [
+        "1053"
+      ],
+      "names": {
+        "zh": "秃鹫 2026年圣诞节限定立绘",
+        "ja": "Vautour · 2026年 クリスマス",
+        "en": "Vautour · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "normal",
+      "image": "/artworks/527e1c14b748.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu643HDIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/f/fa/KanMusu643HDIllustChristmas2026.png",
+      "sourceCaption": "秃鹫",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-1053-4cf2620712c9",
+      "shipId": "1053",
+      "variantId": "1053",
+      "variantIds": [
+        "1053"
+      ],
+      "names": {
+        "zh": "秃鹫 2026年圣诞节限定中破立绘",
+        "ja": "Vautour · 2026年 クリスマス",
+        "en": "Vautour · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "damaged",
+      "image": "/artworks/4cf2620712c9.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu643HDDmgIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/b/b0/KanMusu643HDDmgIllustChristmas2026.png",
+      "sourceCaption": "秃鹫 中破",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-1053-57ef19126883",
+      "shipId": "1053",
+      "variantId": "1058",
+      "variantIds": [
+        "1058"
+      ],
+      "names": {
+        "zh": "秃鹫改 2026年圣诞节限定立绘",
+        "ja": "Vautour改 · 2026年 クリスマス",
+        "en": "Vautour Kai · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "normal",
+      "image": "/artworks/57ef19126883.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu648HDIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/8/82/KanMusu648HDIllustChristmas2026.png",
+      "sourceCaption": "秃鹫改",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-1053-ba90cb8b29b8",
+      "shipId": "1053",
+      "variantId": "1058",
+      "variantIds": [
+        "1058"
+      ],
+      "names": {
+        "zh": "秃鹫改 2026年圣诞节限定中破立绘",
+        "ja": "Vautour改 · 2026年 クリスマス",
+        "en": "Vautour Kai · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "damaged",
+      "image": "/artworks/ba90cb8b29b8.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu648HDDmgIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/6/6f/KanMusu648HDDmgIllustChristmas2026.png",
+      "sourceCaption": "秃鹫改 中破",
+      "sourceLocked": true
+    },
+    {
       "id": "art-1055-84179e485c38",
       "shipId": "1055",
       "variantId": "1055",
@@ -69485,6 +70081,88 @@
       "sourceLocked": true
     },
     {
+      "id": "art-1055-d1473af1016b",
+      "shipId": "1055",
+      "variantId": "1055",
+      "variantIds": [
+        "1055",
+        "1060"
+      ],
+      "names": {
+        "zh": "贝阿恩/贝阿恩改 2026年圣诞节限定立绘",
+        "ja": "Béarn · 2026年 クリスマス",
+        "en": "Béarn · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "normal",
+      "image": "/artworks/d1473af1016b.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu645HDIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/c/ca/KanMusu645HDIllustChristmas2026.png",
+      "sourceCaption": "贝阿恩/改",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-1055-be313fbb8d0d",
+      "shipId": "1055",
+      "variantId": "1055",
+      "variantIds": [
+        "1055",
+        "1060"
+      ],
+      "names": {
+        "zh": "贝阿恩/贝阿恩改 2026年圣诞节限定中破立绘",
+        "ja": "Béarn · 2026年 クリスマス",
+        "en": "Béarn · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "damaged",
+      "image": "/artworks/be313fbb8d0d.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu645HDDmgIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/8/80/KanMusu645HDDmgIllustChristmas2026.png",
+      "sourceCaption": "贝阿恩/改 中破",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-1055-e300f1a53d35",
+      "shipId": "1055",
+      "variantId": "1061",
+      "variantIds": [
+        "1061"
+      ],
+      "names": {
+        "zh": "贝阿恩 amélioration 2026年圣诞节限定立绘",
+        "ja": "Béarn amélioration · 2026年 クリスマス",
+        "en": "Béarn Amélioration · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "normal",
+      "image": "/artworks/e300f1a53d35.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu651HDIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/e/e5/KanMusu651HDIllustChristmas2026.png",
+      "sourceCaption": "贝阿恩 amélioration",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-1055-e04ccdd649f2",
+      "shipId": "1055",
+      "variantId": "1061",
+      "variantIds": [
+        "1061"
+      ],
+      "names": {
+        "zh": "贝阿恩 amélioration 2026年圣诞节限定中破立绘",
+        "ja": "Béarn amélioration · 2026年 クリスマス",
+        "en": "Béarn Amélioration · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "damaged",
+      "image": "/artworks/e04ccdd649f2.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu651HDDmgIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/7/74/KanMusu651HDDmgIllustChristmas2026.png",
+      "sourceCaption": "贝阿恩 amélioration 中破",
+      "sourceLocked": true
+    },
+    {
       "id": "art-1062-25f4579df99e",
       "shipId": "1062",
       "variantId": "1062",
@@ -69813,6 +70491,86 @@
       "image": "/artworks/63b8c8ce2446.webp",
       "source": "https://zh.kcwiki.cn/wiki/File:KanMusu660HDDmgIllustSanma2026.png",
       "sourceImage": "https://uploads.kcwiki.cn/commons/0/02/KanMusu660HDDmgIllustSanma2026.png",
+      "sourceCaption": "日枝丸改 中破",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-1065-453223d5cb6c",
+      "shipId": "1065",
+      "variantId": "1065",
+      "variantIds": [
+        "1065"
+      ],
+      "names": {
+        "zh": "日枝丸 2026年圣诞节限定立绘",
+        "ja": "日枝丸 · 2026年 クリスマス",
+        "en": "Hie Maru · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "normal",
+      "image": "/artworks/453223d5cb6c.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu655HDIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/2/21/KanMusu655HDIllustChristmas2026.png",
+      "sourceCaption": "日枝丸",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-1065-817490ecdab4",
+      "shipId": "1065",
+      "variantId": "1065",
+      "variantIds": [
+        "1065"
+      ],
+      "names": {
+        "zh": "日枝丸 2026年圣诞节限定中破立绘",
+        "ja": "日枝丸 · 2026年 クリスマス",
+        "en": "Hie Maru · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "damaged",
+      "image": "/artworks/817490ecdab4.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu655HDDmgIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/9/9c/KanMusu655HDDmgIllustChristmas2026.png",
+      "sourceCaption": "日枝丸 中破",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-1065-1338927bd602",
+      "shipId": "1065",
+      "variantId": "1070",
+      "variantIds": [
+        "1070"
+      ],
+      "names": {
+        "zh": "日枝丸改 2026年圣诞节限定立绘",
+        "ja": "日枝丸改 · 2026年 クリスマス",
+        "en": "Hie Maru Kai · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "normal",
+      "image": "/artworks/1338927bd602.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu660HDIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/8/8f/KanMusu660HDIllustChristmas2026.png",
+      "sourceCaption": "日枝丸改",
+      "sourceLocked": true
+    },
+    {
+      "id": "art-1065-6b76d19998b1",
+      "shipId": "1065",
+      "variantId": "1070",
+      "variantIds": [
+        "1070"
+      ],
+      "names": {
+        "zh": "日枝丸改 2026年圣诞节限定中破立绘",
+        "ja": "日枝丸改 · 2026年 クリスマス",
+        "en": "Hie Maru Kai · Christmas 2026"
+      },
+      "kind": "seasonal",
+      "damage": "damaged",
+      "image": "/artworks/6b76d19998b1.webp",
+      "source": "https://zh.kcwiki.cn/wiki/File:KanMusu660HDDmgIllustChristmas2026.png",
+      "sourceImage": "https://uploads.kcwiki.cn/commons/5/51/KanMusu660HDDmgIllustChristmas2026.png",
       "sourceCaption": "日枝丸改 中破",
       "sourceLocked": true
     }

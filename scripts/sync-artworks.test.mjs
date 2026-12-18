@@ -30,6 +30,22 @@ async function fixture(artworks) {
 }
 
 describe('combined artwork synchronization', () => {
+  it('keeps shared standard art when a locked seasonal set is missing from the gallery', async () => {
+    const ship = ships[0];
+    const variant = ship.variants[0];
+    const seasonal = catalog.artworks.filter((art) => art.variantId === ship.id && art.kind === 'seasonal' && art.damage === 'normal')
+      .slice(0, 2).map((art) => ({ ...art, sourceLocked: true }));
+    const test = await fixture(seasonal);
+    const filename = `KanMusu${ship.wikiId}Illust.png`;
+    await writeFile(resolve(test.cache, `page-${ship.id}.html`), `<li class="gallerybox"><a href="/wiki/File:${filename}"><img src="https://uploads.kcwiki.cn/commons/a/ab/${filename}"></a><div class="gallerytext">${ship.names.zh}/${variant.names.zh} 全身图</div></li>`);
+    await test.invoke(['--limit=1', '--metadata-only']);
+    const { artworks } = JSON.parse(await readFile(test.output, 'utf8'));
+    expect(artworks).toHaveLength(3);
+    expect(artworks).toEqual(expect.arrayContaining([
+      expect.objectContaining({ kind: 'standard', variantIds: [ship.id, variant.id] }), ...seasonal,
+    ]));
+  });
+
   it('retains corrected sources and saved artwork IDs when a gallery combines forms', async () => {
     const ship = ships[0];
     const variant = ship.variants[0];

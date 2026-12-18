@@ -8,7 +8,7 @@
   },
   "coverage": {
     "manual": 3,
-    "yolo": 3582
+    "yolo": 3618
   },
   "images": {
     "/artworks/92d697a0aeb6.webp": {"size":[400,880],"rect":[129,116,199,199],"method":"yolo","score":0.851,"sha256":"c43c63a71ae20675e13450000e6fdb4afb0ce15fc809d00c2d73fc292e96a055"},
@@ -3595,6 +3595,42 @@
     "/artworks/1b8db3aba746.webp": {"size":[462,681],"rect":[35,0,233,233],"method":"yolo","score":0.879,"sha256":"e2bce75599e7df688b4543e96deed3caede5c9451fb22bad7a8a684d16fd78b8"},
     "/artworks/5a47cbfc6936.webp": {"size":[531,617],"rect":[123,0,229,229],"method":"yolo","score":0.875,"sha256":"71bacfb30faccbcbbcc91f6eeb4ef2882394bc73bda6a363cde7b85acb3e0891"},
     "/artworks/753ea18e2f20.webp": {"size":[500,681],"rect":[36,0,232,232],"method":"yolo","score":0.878,"sha256":"f0e6e3b002ef62e5a4b39e8b0c8638997829acb1cbf4614ea7d69c363c6368dd"},
-    "/artworks/63b8c8ce2446.webp": {"size":[539,646],"rect":[134,0,224,224],"method":"yolo","score":0.876,"sha256":"6cca1c4a32896cd0e3d6174115b8455004c38ccd0f5ec66dbc074d83f042a6ea"}
+    "/artworks/63b8c8ce2446.webp": {"size":[539,646],"rect":[134,0,224,224],"method":"yolo","score":0.876,"sha256":"6cca1c4a32896cd0e3d6174115b8455004c38ccd0f5ec66dbc074d83f042a6ea"},
+    "/artworks/49be8fecd620.webp": {"size":[717,1000],"rect":[203,21,229,229],"method":"yolo","score":0.866,"sha256":"8441594975a00350fc8901e6a6afe2a5e94515df13f135d8bde505767f293af3"},
+    "/artworks/0523998b1a8f.webp": {"size":[658,804],"rect":[263,26,216,216],"method":"yolo","score":0.881,"sha256":"6969837dd2ffbfc62c9278223f7ab248eab2e5312bd84577e9b23fce7c410bb7"},
+    "/artworks/24f9dd515d56.webp": {"size":[486,815],"rect":[183,39,252,252],"method":"yolo","score":0.878,"sha256":"f93734aefa7e21eee396c6223a5e8cfb16e9c1eb5538dcde9b44f4abe6811cd6"},
+    "/artworks/123434456157.webp": {"size":[403,608],"rect":[1,27,218,218],"method":"yolo","score":0.874,"sha256":"e0dbcc0d74e3f2d767364fb5c28bda0369cf6cb6089632d51a052fbdabc0c598"},
+    "/artworks/bab36890fafd.webp": {"size":[485,1000],"rect":[108,0,225,225],"method":"yolo","score":0.863,"sha256":"dd5615f51d77fe025e00d0fe302aed73cc4ce2baab58d51c8248fc9ac1a4a2fe"},
+    "/artworks/123679ff4b3b.webp": {"size":[588,1000],"rect":[156,0,230,230],"method":"yolo","score":0.856,"sha256":"c173318e5f8aaf2224e55923542aaa41935c95d78eccc1b1b7232bb6f762e230"},
+    "/artworks/efb90ac8e447.webp": {"size":[423,996],"rect":[104,0,206,206],"method":"yolo","score":0.865,"sha256":"7e33f94569f203559e1c4c22f907686779b465f2bd96b72cdcf5012ac6fae0e8"},
+    "/artworks/fea1d07efa56.webp": {"size":[695,860],"rect":[199,0,209,209],"method":"yolo","score":0.874,"sha256":"c38f4a4ce67e9b117e130cdf8103c90e40634280bb6e17871b45a5bbb0f246c6"},
+    "/artworks/859d3f959a7f.webp": {"size":[431,982],"rect":[99,40,224,224],"method":"yolo","score":0.874,"sha256":"edd98510e27c40f92e6b166ad0dfac4511d25bd32b301768691907e8bb0aa65c"},
+    "/artworks/181eb6e71d9b.webp": {"size":[505,815],"rect":[110,157,193,193],"method":"yolo","score":0.856,"sha256":"828321faf19841220afa3bab70d311bbae224d822884d72789641b39823deead"},
+    "/artworks/278bf6d94338.webp": {"size":[351,739],"rect":[49,0,269,269],"method":"yolo","score":0.884,"sha256":"2eea9dd2810e4b6efaac46f09b77f6da9e9bfafa9348370ad555ddfaf6cfe8c3"},
+    "/artworks/5ddfd4ce0b9f.webp": {"size":[472,743],"rect":[86,16,255,255],"method":"yolo","score":0.867,"sha256":"343285099cec3aadb29ef345a420d2cdb822b50abf5fd8f40d31c54f1156b26a"},
+    "/artworks/5d388116cffa.webp": {"size":[448,1000],"rect":[223,38,206,206],"method":"yolo","score":0.845,"sha256":"fdf594ad26c9c4128ebe5a2e5024eb9a065c92969a352cbc9ea90ad71baa6fbb"},
+    "/artworks/daf2ea491098.webp": {"size":[508,1000],"rect":[238,8,201,201],"method":"yolo","score":0.861,"sha256":"dc333945fa1ea7476eae841730f56836391c53122a1d38475c61c83ee683bc1c"},
+    "/artworks/67b0a0c91af7.webp": {"size":[581,855],"rect":[150,4,261,261],"method":"yolo","score":0.874,"sha256":"a540aa628eb2674769a28b6607dfa324d88b52423444a232b8e968d966aa8b7c"},
+    "/artworks/ddd02b0c86dc.webp": {"size":[432,831],"rect":[117,0,252,252],"method":"yolo","score":0.866,"sha256":"f2612320e852eeea26f818a03fc6defacd4e9c5a3dc168a939e9185ef1516f7e"},
+    "/artworks/6dc1808c609c.webp": {"size":[590,853],"rect":[160,4,260,260],"method":"yolo","score":0.874,"sha256":"b4300b3a1ab3742c09ce798ee9e77db8f71728d61eda3b1d30f6157c879c347d"},
+    "/artworks/65e182e45b53.webp": {"size":[432,831],"rect":[119,0,249,249],"method":"yolo","score":0.865,"sha256":"7fc5f05af473dde6c0e68360fa42069be7021cc95eba9d8d5675da758e9f2c5c"},
+    "/artworks/75d0507250b4.webp": {"size":[472,853],"rect":[166,13,244,244],"method":"yolo","score":0.878,"sha256":"702d660c3abc23e78705f35ae60e60258f2e52622fa70e528b638939d1b2f8a4"},
+    "/artworks/8a47f713924c.webp": {"size":[463,831],"rect":[170,0,245,245],"method":"yolo","score":0.87,"sha256":"b613e20152c86e900f446d8df2e190ff54f78ef3b1271703f0ac52c25470351e"},
+    "/artworks/79fce5f14832.webp": {"size":[385,857],"rect":[47,0,222,222],"method":"yolo","score":0.858,"sha256":"ed8fa972a892722d46de8cd3feac24275683bd6702dacf79d683139709a751e4"},
+    "/artworks/16b80f3a186a.webp": {"size":[418,816],"rect":[9,2,207,207],"method":"yolo","score":0.858,"sha256":"5eeb2fdd251eaac75082fab6f7f68749e239a28cefa6714f82d844ba6459506e"},
+    "/artworks/3575a9e0ea84.webp": {"size":[437,838],"rect":[127,0,233,233],"method":"yolo","score":0.86,"sha256":"36b10a3c505fb7365d226ca54a0c90bead173db2ac5374f823ed48c8dae30123"},
+    "/artworks/d59a8892136f.webp": {"size":[448,847],"rect":[99,0,216,216],"method":"yolo","score":0.857,"sha256":"6745309333d95e8b6b1f572c576bd0ee07b0ed463f781ad1ede9bcfaa5f75e93"},
+    "/artworks/527e1c14b748.webp": {"size":[474,945],"rect":[47,22,217,217],"method":"yolo","score":0.856,"sha256":"5a2ca42166685f12ce17e52cccf1455bb180caf326f38dafeab2301536119350"},
+    "/artworks/4cf2620712c9.webp": {"size":[500,685],"rect":[2,0,225,225],"method":"yolo","score":0.861,"sha256":"a81d80c8159c8adf827e7575741f1c7ce23bebcf0cd0806d00c20508ff432e29"},
+    "/artworks/57ef19126883.webp": {"size":[543,944],"rect":[115,22,219,219],"method":"yolo","score":0.862,"sha256":"ce2ab2aa8f66e904f6da56e759953ef03dfc0785f94b6e3641d5b0f5c6e91727"},
+    "/artworks/ba90cb8b29b8.webp": {"size":[523,685],"rect":[4,0,223,223],"method":"yolo","score":0.868,"sha256":"037a0d8d2d89d626e7c102086ba252c35dae23e5a2fc3bd1b0afab55c9d28055"},
+    "/artworks/d1473af1016b.webp": {"size":[372,997],"rect":[96,18,208,208],"method":"yolo","score":0.855,"sha256":"2a2b8a0cf0cfd291ce081383ec23cc1e43f99afc46f57c94c7445c06bdb1ad24"},
+    "/artworks/be313fbb8d0d.webp": {"size":[557,932],"rect":[30,0,232,232],"method":"yolo","score":0.86,"sha256":"5f8032379164c367970bba4731b4203111f00ff794cad485d9f4660b37bd9454"},
+    "/artworks/e300f1a53d35.webp": {"size":[372,999],"rect":[96,17,208,208],"method":"yolo","score":0.841,"sha256":"bb888d1c594737040e35086a4aadf4b971877c9f498791fc373f43fa77891859"},
+    "/artworks/e04ccdd649f2.webp": {"size":[557,932],"rect":[30,0,232,232],"method":"yolo","score":0.86,"sha256":"4ab23905c10e6728692db9329213a88aa88c7302cc20a8b241281b643726aab6"},
+    "/artworks/453223d5cb6c.webp": {"size":[329,1000],"rect":[63,3,220,220],"method":"yolo","score":0.863,"sha256":"765f63903fba47244fcb3e88151828942145173219ce548d554ee435ccf2d1d1"},
+    "/artworks/817490ecdab4.webp": {"size":[274,1000],"rect":[8,4,219,219],"method":"yolo","score":0.861,"sha256":"ef081cd578c3b8e58da14610e7ae1cc4bccae30929e8ab7b1cc3ac4c3319e6dc"},
+    "/artworks/1338927bd602.webp": {"size":[291,1000],"rect":[57,0,228,228],"method":"yolo","score":0.859,"sha256":"6239ca256ce35de08ad6fd2ae1395aa8e7106e562c4868e2328faf8582d0a635"},
+    "/artworks/6b76d19998b1.webp": {"size":[236,1000],"rect":[3,0,227,227],"method":"yolo","score":0.86,"sha256":"9d89b8b484c826208e476c10c7cc740b7dddf2bd385d3c2d7de98d715799a05c"}
   }
 }
